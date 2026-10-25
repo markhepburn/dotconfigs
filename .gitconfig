@@ -33,8 +33,8 @@
     autoSetupRemote = true
     followTags = true
 [fetch]
-    prune = true
-    pruneTags = true
+    # prune = true
+    # pruneTags = true
     all = true
 [include]
     path = ~/.gitconfig.private
