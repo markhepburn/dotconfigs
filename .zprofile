@@ -33,7 +33,7 @@ fi
 
 export PATH
 
-export SSH_AUTH_SOCK=/run/user/$UID/keyring/ssh
+export SSH_AUTH_SOCK=/run/user/$UID/gcr/ssh
 
 # for Emacs:
 export LD_LIBRARY_PATH=~/Projects/tree-sitter
