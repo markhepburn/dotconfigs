@@ -36,7 +36,7 @@ export PATH
 export SSH_AUTH_SOCK=/run/user/$UID/gcr/ssh
 
 # for Emacs:
-export LD_LIBRARY_PATH=~/Projects/tree-sitter
+# export LD_LIBRARY_PATH=~/Projects/tree-sitter
 
 export TERM=xterm-256color
 
