@@ -42,13 +42,6 @@ DISABLE_AUTO_UPDATE="true"
 # Uncomment following line if you want red dots to be displayed while waiting for completion
 # COMPLETION_WAITING_DOTS="true"
 
-# virtualenvwrapper integration; plugin doesn't work on its own (fails sourcing bash completion):
-export WORKON_HOME=~/.virtualenvs
-mkdir -p $WORKON_HOME
-PATH="/usr/share/virtualenvwrapper/:$PATH"
-
-alias mkvirtualenv3="mkvirtualenv --python=`which python3`"
-
 # Which plugins would you like to load? (plugins can be found in ~/.oh-my-zsh/plugins/*)
 # Custom plugins may be added to ~/.oh-my-zsh/custom/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
