@@ -19,6 +19,7 @@ syft = "latest"
 duckdb = "latest"
 jj = "latest"
 "github:abogoyavlensky/clj-pulse" = "latest"
+"github:DNSControl/dnscontrol" = "latest"
 
 [settings]
 experimental = true
