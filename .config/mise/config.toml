@@ -18,6 +18,7 @@ yarn = "1"
 syft = "latest"
 duckdb = "latest"
 jj = "latest"
+"github:abogoyavlensky/clj-pulse" = "latest"
 
 [settings]
 experimental = true
